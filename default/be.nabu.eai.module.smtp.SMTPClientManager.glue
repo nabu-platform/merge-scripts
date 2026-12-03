@@ -92,7 +92,7 @@ result/loginMethod = parameter(
 	encrypted: false,
 	optional: true,
 	raw: result/loginMethod,
-	enumeration: "PLAIN", "LOGIN", "CRAM_MD5", "XOAUTH")/current
+	enumeration: "PLAIN", "LOGIN", "CRAM_MD5", "XOAUTH", "XOAUTH2")/current
 
 result/implicitSSL = parameter(
 	name: "implicitSSL",
